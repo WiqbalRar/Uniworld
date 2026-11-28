@@ -1,8 +1,7 @@
 <div align="Center">
-  <img alt="Banner" src="pattern.png" />
+  <img alt="Banner" src="banner.png" />
   <h1>Uniworld</h1>
-  <h2>A quiet and lonely world...</h2>
-  <h3>! We recommend reducing the render distance to 2 for a better experience !</h3>
+  <h2>Under Construction</h2>
 </div>
 
 <div align="center"> 
